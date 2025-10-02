@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Coffee Service Audience">d7cb1edac3d0b210d3523cec05013148</applicability>
+        <list display_value="Open">13cb1edac3d0b210d3523cec0501314c</list>
+        <order>0</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>joatan</sys_created_by>
+        <sys_created_on>2025-10-02 14:23:52</sys_created_on>
+        <sys_id>5bcb1edac3d0b210d3523cec0501315e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Coffee Service" source="x_691012_coffee_0">8acb9adac3d0b210d3523cec050131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Coffee Service">8acb9adac3d0b210d3523cec050131be</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_5bcb1edac3d0b210d3523cec0501315e</sys_update_name>
+        <sys_updated_by>joatan</sys_updated_by>
+        <sys_updated_on>2025-10-02 14:23:52</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+</record_update>

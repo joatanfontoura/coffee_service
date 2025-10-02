@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>false</can_share>
+        <can_write>false</can_write>
+        <dashboard display_value="Coffee Service Requests">17cb1edac3d0b210d3523cec0501316c</dashboard>
+        <group/>
+        <owner>false</owner>
+        <role display_value="x_691012_coffee_0.agent" name="x_691012_coffee_0.agent">0fcbdadac3d0b210d3523cec050131d7</role>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>joatan</sys_created_by>
+        <sys_created_on>2025-10-02 14:23:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>98db5edac3d0b210d3523cec0501313f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>17cb1edac3d0b210d3523cec0501316c</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Coffee Service" source="x_691012_coffee_0">8acb9adac3d0b210d3523cec050131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Coffee Service">8acb9adac3d0b210d3523cec050131be</sys_scope>
+        <sys_update_name>par_dashboard_permission_98db5edac3d0b210d3523cec0501313f</sys_update_name>
+        <sys_updated_by>joatan</sys_updated_by>
+        <sys_updated_on>2025-10-02 14:23:56</sys_updated_on>
+        <user/>
+    </par_dashboard_permission>
+</record_update>
